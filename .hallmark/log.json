@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "Bento Grid",
+  "theme": "studio",
+  "axes": "light/roman-serif/warm",
+  "hero": "Poster",
+  "nav": "banner over a retracting bar",
+  "footer": "mast",
+  "imagery": "screenshots 8 (capture.mjs)",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "bento/poster/banner-bar/mast/index-first-section/close-showcase",
+  "sections": [
+   "Hero (48-month line on proof)",
+   "Index (four questions)",
+   "Bento (results)",
+   "Rail (dashboard captures)",
+   "Table (years)",
+   "Grid (three CSV sheets + code)",
+   "Showcase (dashboard close)",
+   "Footer mast"
+  ],
+  "signature": "the 48-month revenue line measured by orange guides at peak and floor",
+  "waived": [],
+  "prompt": "landing page giới thiệu đề tài BTL",
+  "date": "2026-12-05",
+  "mode": "build"
+ }
+]

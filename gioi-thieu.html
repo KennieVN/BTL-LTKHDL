@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đề tài 1: Phân tích dữ liệu bán hàng</title>
+<meta name="description" content="Giới thiệu đề tài 1: phân tích doanh thu, lợi nhuận 2014 đến 2017 từ ba file CSV bằng pandas, kèm dashboard.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="vendor/landing-fonts.css">
+<link rel="stylesheet" href="landing/landing.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+
+<header class="masthead" data-masthead>
+  <div class="banner">
+    <div class="container banner__in">
+      <span>Bài tập lớn</span>
+      <span>Dữ liệu bán hàng 01/2014 đến 12/2017</span>
+    </div>
+  </div>
+  <div class="container navbar">
+    <a class="wordmark" href="#top" aria-label="Đề tài 1, về đầu trang">Đề tài 1</a>
+    <nav aria-label="Các phần của trang">
+      <ul class="bar__links">
+        <li><a href="#cau-hoi">Câu hỏi</a></li>
+        <li><a href="#ket-qua">Kết quả</a></li>
+        <li><a href="#du-lieu">Dữ liệu</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--quiet bar__action" href="index.html">Mở dashboard</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero proof" id="top">
+  <div class="container hero__in">
+    <figure class="hero__chart chart" aria-label="Biểu đồ doanh thu theo tháng, 48 tháng từ 01/2014 đến 12/2017">
+      <div class="plot">
+        <svg class="plot__line" viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Đường doanh thu theo tháng">
+          <polyline points="0.0,354.4 21.3,385.5 42.6,221.8 63.8,310.4 85.1,324.3 106.4,289.3 127.7,291.4 148.9,310.7 170.2,138.3 191.5,299.3 212.8,148.4 234.0,177.5 255.3,341.8 276.6,361.8 297.9,276.1 319.1,290.6 340.4,303.6 361.7,320.6 383.0,308.0 404.3,281.9 425.5,193.3 446.8,299.5 468.1,156.9 489.4,160.3 510.6,340.7 531.9,326.5 553.2,234.5 574.5,276.0 595.7,217.6 617.0,270.9 638.3,274.4 659.6,300.4 680.9,165.1 702.1,209.0 723.4,145.9 744.7,89.6 766.0,259.3 787.2,335.0 808.5,211.6 829.8,283.1 851.1,258.4 872.3,230.5 893.6,255.2 914.9,198.0 936.2,118.8 957.4,151.1 978.7,21.0 1000.0,131.7"/>
+        </svg>
+        <span class="guide guide--h" style="--y: 5.24%" aria-hidden="true"></span>
+        <span class="guide guide--h" style="--y: 96.38%" aria-hidden="true"></span>
+        <span class="guide guide--v" style="--x: 0%" aria-hidden="true"></span>
+        <span class="guide guide--v" style="--x: 25.53%" aria-hidden="true"></span>
+        <span class="guide guide--v" style="--x: 51.06%" aria-hidden="true"></span>
+        <span class="guide guide--v" style="--x: 76.6%" aria-hidden="true"></span>
+        <span class="mark" style="--x: 97.87%; --y: 5.24%" aria-hidden="true"></span>
+        <span class="mark" style="--x: 2.13%; --y: 96.38%" aria-hidden="true"></span>
+        <small class="readout readout--top" style="--y: 5.24%">Cao nhất <b class="num">$118.447,82</b>, tháng 11/2017</small>
+        <small class="readout readout--bottom" style="--y: 96.38%">Thấp nhất <b class="num">$4.519,89</b>, tháng 02/2014</small>
+      </div>
+      <ol class="years" aria-label="Năm">
+        <li>2014</li><li>2015</li><li>2016</li><li>2017</li>
+      </ol>
+    </figure>
+
+    <div class="hero__text">
+      <h1>Phân tích dữ liệu bán hàng</h1>
+      <div class="hero__side">
+        <p class="lead">Đánh giá kinh doanh 48 tháng từ 9.993 dòng đơn hàng.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="index.html">Mở dashboard</a>
+          <a class="btn btn--quiet" href="#cau-hoi">Xem bốn câu hỏi</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--index" id="cau-hoi" aria-labelledby="cau-hoi-h">
+  <div class="container">
+    <div class="head">
+      <h2 id="cau-hoi-h">Bốn câu hỏi, bốn đoạn pandas</h2>
+      <p class="lead">Mỗi ý là một ô code trong Untitled14.ipynb.</p>
+    </div>
+    <ol class="index">
+      <li>
+        <h3><a href="index.html#cardCat">Doanh thu theo sản phẩm, khu vực, thời gian</a></h3>
+        <code>groupby("category")</code>
+        <p>Technology dẫn đầu, <span class="num">$836.154,03</span></p>
+      </li>
+      <li>
+        <h3><a href="index.html#san-pham">Sản phẩm doanh thu, lợi nhuận cao nhất</a></h3>
+        <code>idxmax()</code>
+        <p>Một máy photocopy Canon đứng đầu cả hai</p>
+      </li>
+      <li>
+        <h3><a href="index.html#xu-huong">Xu hướng doanh thu theo tháng</a></h3>
+        <code>to_period("M")</code>
+        <p>Cao điểm vào tháng 9, 11 và 12</p>
+      </li>
+      <li>
+        <h3><a href="index.html#du-lieu">Kết hợp ba bảng bằng merge</a></h3>
+        <code>merge(how="left")</code>
+        <p>Trước và sau merge đều <span class="num">9.993</span> dòng</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--bento" id="ket-qua" aria-labelledby="ket-qua-h">
+  <div class="container">
+    <div class="head head--split">
+      <h2 id="ket-qua-h">Bán nhiều chưa chắc lãi nhiều</h2>
+      <p class="lead">Tổng doanh thu <span class="num">$2.296.919,49</span>, lợi nhuận <span class="num">$286.409,08</span>, biên 12,47%.</p>
+    </div>
+
+    <div class="bento">
+      <article class="tile tile--lead crop">
+        <h3>Furniture bán thứ hai, lãi thấp nhất</h3>
+        <table class="bars" aria-describedby="cat-cap">
+          <caption id="cat-cap" class="visually-hidden">Doanh thu và lợi nhuận theo danh mục</caption>
+          <tbody>
+            <tr><th scope="row">Technology</th><td>
+              <span class="bar" style="--v: 1"></span><span class="val num">$836.154,03</span>
+              <span class="bar bar--soft" style="--v: 0.174"></span><span class="val num">$145.454,95</span></td></tr>
+            <tr><th scope="row">Furniture</th><td>
+              <span class="bar" style="--v: 0.887"></span><span class="val num">$741.718,42</span>
+              <span class="bar bar--soft" style="--v: 0.022"></span><span class="val num">$18.463,33</span></td></tr>
+            <tr><th scope="row">Office Supplies</th><td>
+              <span class="bar" style="--v: 0.86"></span><span class="val num">$719.047,03</span>
+              <span class="bar bar--soft" style="--v: 0.1465"></span><span class="val num">$122.490,80</span></td></tr>
+          </tbody>
+        </table>
+        <p class="key"><span class="key__sw"></span>Doanh thu <span class="key__sw key__sw--soft"></span>Lợi nhuận</p>
+      </article>
+
+      <article class="tile crop">
+        <h3>West chiếm 31,58% doanh thu</h3>
+        <table class="bars bars--one" aria-describedby="reg-cap">
+          <caption id="reg-cap" class="visually-hidden">Tỷ trọng doanh thu theo khu vực</caption>
+          <tbody>
+            <tr><th scope="row">West</th><td><span class="bar" style="--v: 1"></span><span class="val num">31,58%</span></td></tr>
+            <tr><th scope="row">East</th><td><span class="bar" style="--v: 0.935"></span><span class="val num">29,54%</span></td></tr>
+            <tr><th scope="row">Central</th><td><span class="bar" style="--v: 0.691"></span><span class="val num">21,82%</span></td></tr>
+            <tr><th scope="row">South</th><td><span class="bar" style="--v: 0.54"></span><span class="val num">17,05%</span></td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="tile crop">
+        <h3>Ba nhóm hàng bán lỗ</h3>
+        <table class="bars bars--one bars--loss" aria-describedby="loss-cap">
+          <caption id="loss-cap" class="visually-hidden">Lợi nhuận âm theo danh mục con</caption>
+          <tbody>
+            <tr><th scope="row">Tables</th><td><span class="bar" style="--v: 1"></span><span class="val num">−$17.725,48</span></td></tr>
+            <tr><th scope="row">Bookcases</th><td><span class="bar" style="--v: 0.196"></span><span class="val num">−$3.472,56</span></td></tr>
+            <tr><th scope="row">Supplies</th><td><span class="bar" style="--v: 0.067"></span><span class="val num">−$1.189,10</span></td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="tile crop">
+        <h3>Canon imageCLASS 2200 Advanced Copier</h3>
+        <dl class="pair">
+          <div><dt>Doanh thu</dt><dd class="num">$61.599,82</dd></div>
+          <div><dt>Lợi nhuận</dt><dd class="num">$25.199,93</dd></div>
+        </dl>
+      </article>
+
+      <article class="tile crop">
+        <h3>Tháng 11 bán chạy nhất</h3>
+        <ol class="months" aria-label="Doanh thu trung bình theo tháng trong năm">
+          <li style="--v: 0.269"><span>T1</span></li>
+          <li style="--v: 0.17"><span>T2</span></li>
+          <li style="--v: 0.582"><span>T3</span></li>
+          <li style="--v: 0.39"><span>T4</span></li>
+          <li style="--v: 0.44"><span>T5</span></li>
+          <li style="--v: 0.433"><span>T6</span></li>
+          <li style="--v: 0.418"><span>T7</span></li>
+          <li style="--v: 0.451"><span>T8</span></li>
+          <li style="--v: 0.873"><span>T9</span></li>
+          <li style="--v: 0.568"><span>T10</span></li>
+          <li class="is-top" style="--v: 1"><span>T11</span></li>
+          <li style="--v: 0.923"><span>T12</span></li>
+        </ol>
+        <p class="note">Trung bình T11 <span class="num">$88.115,27</span>, T2 <span class="num">$14.937,81</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--rail" id="dashboard" aria-labelledby="dashboard-h">
+  <div class="container">
+    <div class="head head--split">
+      <h2 id="dashboard-h">Dashboard, chụp từng khung</h2>
+      <p class="lead">Bảy khung trong index.html, chưa áp bộ lọc nào.</p>
+    </div>
+  </div>
+  <ul class="rail" tabindex="0" aria-label="Ảnh chụp các khung của dashboard">
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-1" data-kind="product" data-alt="Khung xu hướng doanh thu theo tháng"><img src="images/screens/p-xu-huong-home-desktop-part.png" width="1288" height="922" alt="Biểu đồ đường doanh thu theo tháng, 01/2014 đến 12/2017, kèm dự báo" loading="lazy"></div><figcaption>Xu hướng theo tháng, ý 3</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-2" data-kind="product" data-alt="Khung tỷ trọng doanh thu theo khu vực"><img src="images/screens/p-khu-vuc-home-desktop-part.png" width="1288" height="922" alt="Bốn khu vực với tỷ trọng doanh thu và biên lợi nhuận" loading="lazy"></div><figcaption>Tỷ trọng khu vực, ý 1</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-3" data-kind="product" data-alt="Khung doanh thu và lợi nhuận theo danh mục"><img src="images/screens/p-cardCat-home-desktop-part.png" width="1288" height="854" alt="Biểu đồ cột doanh thu và lợi nhuận của ba danh mục" loading="lazy"></div><figcaption>Theo danh mục, ý 1</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-4" data-kind="product" data-alt="Khung doanh thu theo năm"><img src="images/screens/p-cardYear-home-desktop-part.png" width="1288" height="854" alt="Biểu đồ cột doanh thu bốn năm kèm phần trăm tăng trưởng" loading="lazy"></div><figcaption>Theo năm, ý 1</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-5" data-kind="product" data-alt="Khung doanh thu và lợi nhuận theo danh mục con"><img src="images/screens/p-cardSub-home-desktop-part.png" width="1503" height="1379" alt="Biểu đồ thanh ngang 17 danh mục con, ba nhóm lỗ tô đỏ" loading="lazy"></div><figcaption>Theo danh mục con, ý 1</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-6" data-kind="product" data-alt="Khung doanh thu trung bình theo tháng trong năm"><img src="images/screens/p-cardMoy-home-desktop-part.png" width="1073" height="1379" alt="Doanh thu trung bình của từng tháng trong năm" loading="lazy"></div><figcaption>Tháng trong năm, ý 3</figcaption></figure></li>
+    <li><figure class="shot crop"><div class="shot__frame" data-slot="dash-7" data-kind="product" data-alt="Bảng top 10 sản phẩm theo doanh thu"><img src="images/screens/p-cardTopS-home-desktop-part.png" width="1288" height="1149" alt="Bảng mười sản phẩm doanh thu cao nhất, Canon imageCLASS 2200 đứng đầu" loading="lazy"></div><figcaption>Top 10 doanh thu, ý 2</figcaption></figure></li>
+  </ul>
+</section>
+
+<section class="sec sec--years" id="theo-nam" aria-labelledby="theo-nam-h">
+  <div class="container years-grid">
+    <div class="head">
+      <h2 id="theo-nam-h">Bốn năm, một lần đi lùi</h2>
+      <p class="lead">2015 giảm nhẹ, rồi hai năm tăng liền.</p>
+    </div>
+    <table class="ledger">
+      <caption class="visually-hidden">Doanh thu theo năm và tăng trưởng so với năm trước</caption>
+      <thead><tr><th scope="col">Năm</th><th scope="col"><span class="visually-hidden">Tỷ lệ so với năm cao nhất</span></th><th scope="col" class="r">Doanh thu</th><th scope="col" class="r">So với năm trước</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">2014</th><td><span class="bar" style="--v: 0.66"></span></td><td class="r num">$483.966,13</td><td class="r num muted">năm đầu</td></tr>
+        <tr><th scope="row">2015</th><td><span class="bar" style="--v: 0.642"></span></td><td class="r num">$470.532,51</td><td class="r num is-down">−2,78%</td></tr>
+        <tr><th scope="row">2016</th><td><span class="bar" style="--v: 0.831"></span></td><td class="r num">$609.205,60</td><td class="r num">+29,47%</td></tr>
+        <tr><th scope="row">2017</th><td><span class="bar" style="--v: 1"></span></td><td class="r num">$733.215,26</td><td class="r num">+20,36%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec sec--data" id="du-lieu" aria-labelledby="du-lieu-h">
+  <div class="container">
+    <div class="head head--split">
+      <h2 id="du-lieu-h">Ba file CSV, một bảng chung</h2>
+      <p class="lead">Ghép theo <code>customer_id</code> và <code>product_id</code>, không mất dòng nào.</p>
+    </div>
+    <div class="sheets">
+      <article class="sheet crop">
+        <h3>orders.csv</h3>
+        <p class="sheet__size num">9.993 dòng, 16 cột</p>
+        <ul class="cols"><li class="is-key">customer_id</li><li class="is-key">product_id</li><li>order_date</li><li>region</li><li>sales</li><li>profit</li></ul>
+      </article>
+      <article class="sheet crop">
+        <h3>customers.csv</h3>
+        <p class="sheet__size num">793 dòng, 3 cột</p>
+        <ul class="cols"><li class="is-key">customer_id</li><li>customer_name</li><li>segment</li></ul>
+      </article>
+      <article class="sheet crop">
+        <h3>products.csv</h3>
+        <p class="sheet__size num">1.862 dòng, 4 cột</p>
+        <ul class="cols"><li class="is-key">product_id</li><li>category</li><li>sub_category</li><li>product_name</li></ul>
+      </article>
+    </div>
+    <div class="code-row">
+      <figure class="code">
+        <figcaption>Untitled14.ipynb, ý 4</figcaption>
+<pre><code>df = orders.merge(customers, on="customer_id", how="left")
+df = df.merge(products, on="product_id", how="left")
+
+<span class="out">Số dòng orders   : 9993
+Số dòng sau merge: 9993</span></code></pre>
+      </figure>
+      <p class="code-note">build.py chạy lại đúng hai dòng này và dừng ngay nếu số dòng sau merge khác số dòng orders.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--close" id="mo-dashboard" aria-labelledby="mo-dashboard-h">
+  <div class="container">
+    <div class="head head--split">
+      <h2 id="mo-dashboard-h">Lọc lại mọi con số</h2>
+      <p class="lead">Chọn khu vực, năm, danh mục, phân khúc; nút Code hiện đúng ô notebook.</p>
+    </div>
+    <a class="showcase crop" href="index.html" aria-label="Mở dashboard">
+      <span class="showcase__frame" data-slot="dash-full" data-kind="product" data-alt="Màn hình đầu của dashboard index.html, chưa lọc">
+        <img src="images/screens/dash-home-desktop.png" width="2880" height="1800" alt="Màn hình đầu dashboard: bộ lọc, xu hướng theo tháng, tỷ trọng khu vực, chỉ số tổng quan" loading="lazy">
+      </span>
+    </a>
+    <div class="close-row">
+      <a class="btn btn--quiet" href="index.html">Mở dashboard</a>
+      <p>Dựng lại từ CSV: <code>python build.py</code></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot proof">
+  <div class="container foot__in">
+    <p class="foot__mark" aria-hidden="true">Đề tài 1</p>
+    <ul class="foot__links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="Untitled14.ipynb" download>Untitled14.ipynb</a></li>
+      <li><a href="build.py" download>build.py</a></li>
+      <li><a href="orders.csv" download>orders.csv</a></li>
+      <li><a href="customers.csv" download>customers.csv</a></li>
+      <li><a href="products.csv" download>products.csv</a></li>
+    </ul>
+    <p class="foot__note">Số liệu chép từ output của notebook. Ảnh chụp từ index.html.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const head = document.querySelector('[data-masthead]');
+  let last = 0, ticking = false;
+  addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const y = scrollY;
+      head.classList.toggle('is-retracted', y > 48 && y > last);
+      last = y; ticking = false;
+    });
+  }, { passive: true });
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
