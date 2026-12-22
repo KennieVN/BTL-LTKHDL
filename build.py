@@ -276,7 +276,8 @@ CODE_PANELS = {
                      ["Top 10 lợi nhuận:", "=> Doanh thu cao nhất"])]),
     "du-lieu": ("Nguồn dữ liệu & kết hợp", "Ý 4",
                 [nb("Đọc dữ liệu", ["read_csv"], whole=True),
-                 nb("Kết hợp dữ liệu bằng merge", ["orders.merge"], whole=True)]),
+                 nb("Kết hợp dữ liệu bằng merge", ["orders.merge"], whole=True),
+                 nb("Kiểm tra & chứng minh dữ liệu sạch", ["KIỂM TRA CHẤT LƯỢNG DỮ LIỆU"], whole=True)]),
 }
 code_payload = {k: {"title": t, "y": y, "parts": [p for p in parts if p]}
                 for k, (t, y, parts) in CODE_PANELS.items()}
