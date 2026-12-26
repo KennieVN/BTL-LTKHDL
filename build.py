@@ -57,7 +57,7 @@ def tim_file():
 
 
 files = tim_file()
-orders = doc_csv(files["orders"], parse_dates=["order_date"])
+orders = doc_csv(files["orders"])
 customers = doc_csv(files["customers"])
 products = doc_csv(files["products"])
 
@@ -85,7 +85,108 @@ if thieu:
 print("\n=> Đủ các cột bắt buộc.")
 
 # ---------------------------------------------------------------------------
-# 2. Tái hiện logic notebook (Ý 4 merge phải chạy trước Ý 1–3)
+# 2. Tiền xử lý & làm sạch dữ liệu (đúng logic Untitled14.ipynb)
+# ---------------------------------------------------------------------------
+def chuan_hoa_cot_chu(df_bang, cols_strip, cols_title=(), giu_nbsp=()):
+    """Xóa khoảng trắng đầu/cuối (giữ \\xa0 bên trong nếu giu_nbsp) và chuẩn hóa Title Case."""
+    for c in cols_strip:
+        if c not in df_bang.columns:
+            continue
+        mask = df_bang[c].notna()
+        goc = df_bang.loc[mask, c].astype(str)
+        sach = goc.str.strip(" \t\r\n") if c in giu_nbsp else goc.str.strip()
+        sach = sach.replace("", pd.NA)
+        df_bang.loc[mask, c] = sach
+    for c in cols_title:
+        if c not in df_bang.columns:
+            continue
+        mask = df_bang[c].notna()
+        df_bang.loc[mask, c] = df_bang.loc[mask, c].astype(str).str.title()
+
+
+def tien_xu_ly(orders_in, customers_in, products_in):
+    o = orders_in.copy()
+    c = customers_in.copy()
+    p = products_in.copy()
+
+    # Bước 1: Chuẩn hóa chuỗi văn bản
+    chuan_hoa_cot_chu(c, ["customer_id", "customer_name", "segment"], cols_title=["segment"])
+    chuan_hoa_cot_chu(
+        p, ["product_id", "category", "sub_category", "product_name"],
+        cols_title=["category", "sub_category"], giu_nbsp=["product_name"],
+    )
+    chuan_hoa_cot_chu(
+        o, ["order_id", "customer_id", "product_id", "region", "ship_mode", "country", "state", "city"],
+        cols_title=["region", "ship_mode"],
+    )
+
+    # Bước 2: Chuẩn hóa kiểu số (orders)
+    for col_so in ("sales", "profit", "discount", "quantity", "line_id", "postal_code"):
+        if col_so not in o.columns:
+            continue
+        if o[col_so].dtype == "object" or str(o[col_so].dtype) in ("str", "string"):
+            cleaned = o[col_so].astype("string").str.replace(r"[$,\s]", "", regex=True)
+            o[col_so] = pd.to_numeric(cleaned, errors="coerce")
+        else:
+            o[col_so] = pd.to_numeric(o[col_so], errors="coerce")
+
+    # Bước 3: Chuẩn hóa ngày tháng (đa định dạng -> datetime64)
+    for col_ngay in ("order_date", "ship_date"):
+        if col_ngay in o.columns:
+            o[col_ngay] = pd.to_datetime(o[col_ngay], format="mixed", errors="coerce")
+
+    # Bước 4: Điền khuyết region / ship_mode theo order_id rồi xóa dòng thiếu trường bắt buộc
+    for col_fill in ("region", "ship_mode"):
+        if col_fill in o.columns:
+            o[col_fill] = o[col_fill].fillna(o.groupby("order_id")[col_fill].transform("first"))
+
+    c = c.dropna(subset=[col for col in ("customer_id", "customer_name", "segment") if col in c.columns])
+    p = p.dropna(subset=[col for col in ("product_id", "category", "sub_category", "product_name") if col in p.columns])
+    cot_bb_orders = [col for col in (
+        "line_id", "order_id", "order_date", "ship_date", "ship_mode",
+        "customer_id", "product_id", "region", "sales", "quantity",
+        "discount", "profit", "postal_code",
+    ) if col in o.columns]
+    o = o.dropna(subset=cot_bb_orders)
+
+    # Bước 5: Xử lý trùng lặp & khóa chính
+    c = c.drop_duplicates(subset=["customer_id"], keep="first")
+    p = p.drop_duplicates(subset=["product_id"], keep="first")
+    o = o.drop_duplicates(keep="first")
+    cot_khong_line = [col for col in o.columns if col != "line_id"]
+    o = o.drop_duplicates(subset=cot_khong_line, keep="first")
+
+    # Bước 6: Lọc lỗi nghiệp vụ & toàn vẹn khóa ngoại
+    o = o[o["sales"] > 0]
+    if "quantity" in o.columns:
+        o = o[o["quantity"] > 0]
+    if "discount" in o.columns:
+        o = o[(o["discount"] >= 0) & (o["discount"] <= 1)]
+    if "ship_date" in o.columns:
+        o = o[o["ship_date"] >= o["order_date"]]
+    o = o[o["customer_id"].isin(c["customer_id"])]
+    o = o[o["product_id"].isin(p["product_id"])]
+
+    for col_int in ("line_id", "quantity", "postal_code"):
+        if col_int in o.columns:
+            o[col_int] = o[col_int].astype("int64")
+    for col_flt in ("sales", "profit", "discount"):
+        if col_flt in o.columns:
+            o[col_flt] = o[col_flt].astype("float64")
+
+    return o.reset_index(drop=True), c.reset_index(drop=True), p.reset_index(drop=True)
+
+
+print("\n" + "=" * 70)
+print("B2. TIỀN XỬ LÝ & LÀM SẠCH DỮ LIỆU")
+truoc_so = (len(orders), len(customers), len(products))
+orders, customers, products = tien_xu_ly(orders, customers, products)
+print(f"  orders    : {truoc_so[0]:,} -> {len(orders):,} dòng (xóa {truoc_so[0] - len(orders)} dòng lỗi/trùng)")
+print(f"  customers : {truoc_so[1]:,} -> {len(customers):,} dòng (xóa {truoc_so[1] - len(customers)} dòng lỗi/trùng)")
+print(f"  products  : {truoc_so[2]:,} -> {len(products):,} dòng (xóa {truoc_so[2] - len(products)} dòng lỗi/trùng)")
+
+# ---------------------------------------------------------------------------
+# 2b. Tái hiện logic notebook (Ý 4 merge phải chạy trước Ý 1–3)
 # ---------------------------------------------------------------------------
 df = orders.merge(customers, on="customer_id", how="left")
 df = df.merge(products, on="product_id", how="left")
@@ -275,7 +376,9 @@ CODE_PANELS = {
                  [nb("Top 10 lợi nhuận", ["dt_san_pham =", "top_loi_nhuan =", "idxmax()"],
                      ["Top 10 lợi nhuận:", "=> Doanh thu cao nhất"])]),
     "du-lieu": ("Nguồn dữ liệu & kết hợp", "Ý 4",
-                [nb("Đọc dữ liệu", ["read_csv"], whole=True),
+                [nb("Đọc dữ liệu thô", ["read_csv"], whole=True),
+                 nb("Khảo sát lỗi dữ liệu thô", ["KHẢO SÁT DỮ LIỆU THÔ"], whole=True),
+                 nb("Tiền xử lý & làm sạch dữ liệu", ["TIỀN XỬ LÝ & LÀM SẠCH DỮ LIỆU"], whole=True),
                  nb("Kết hợp dữ liệu bằng merge", ["orders.merge"], whole=True),
                  nb("Kiểm tra & chứng minh dữ liệu sạch", ["KIỂM TRA CHẤT LƯỢNG DỮ LIỆU"], whole=True)]),
 }

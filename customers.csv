@@ -1,4 +1,4 @@
-﻿customer_id,customer_name,segment
+customer_id,customer_name,segment
 AA-10315,Alex Avila,Consumer
 AA-10375,Allen Armold,Consumer
 AA-10480,Andrew Allen,Consumer
@@ -8,7 +8,7 @@ AB-10060,Adam Bellavance,Home Office
 AB-10105,Adrian Barton,Consumer
 AB-10150,Aimee Bixby,Consumer
 AB-10165,Alan Barnes,Consumer
-AB-10255,Alejandro Ballentine,Home Office
+AB-10255,  Alejandro Ballentine  ,Home Office
 AB-10600,Ann Blume,Corporate
 AC-10420,Alyssa Crouse,Corporate
 AC-10450,Amy Cox,Consumer
@@ -41,7 +41,7 @@ AJ-10945,Ashley Jarboe,Consumer
 AJ-10960,Astrea Jones,Consumer
 AM-10360,Alice McCarthy,Corporate
 AM-10705,Anne McFarland,Consumer
-AO-10810,Anthony O'Donnell,Corporate
+ AO-10810,Anthony O'Donnell,Corporate
 AP-10720,Anne Pryor,Home Office
 AP-10915,Arthur Prichep,Consumer
 AR-10345,Alex Russell,Corporate
@@ -63,7 +63,7 @@ AW-10840,Anthony Witt,Consumer
 AW-10930,Arthur Wiediger,Home Office
 AY-10555,Andy Yotov,Corporate
 AZ-10750,Annie Zypern,Consumer
-BB-10990,Barry Blumstein,Corporate
+BB-10990,  Barry Blumstein  ,Corporate
 BB-11545,Brenda Bowman,Corporate
 BC-11125,Becky Castell,Home Office
 BD-11320,Bill Donatelli,Consumer
@@ -73,7 +73,7 @@ BD-11605,Brian Dahlen,Consumer
 BD-11620,Brian DeCherney,Consumer
 BD-11635,Brian Derr,Consumer
 BD-11725,Bruce Degenhardt,Consumer
-BD-11770,Bryan Davis,Consumer
+BD-11770, Bryan Davis,Consumer
 BE-11335,Bill Eplett,Home Office
 BE-11410,Bobby Elias,Consumer
 BE-11455,Brad Eason,Home Office
@@ -104,7 +104,7 @@ BP-11185,Ben Peterman,Corporate
 BP-11230,Benjamin Patterson,Consumer
 BP-11290,Beth Paige,Consumer
 BS-11365,Bill Shonely,Corporate
-BS-11380,Bill Stewart,Corporate
+BS-11380 ,Bill Stewart,Corporate
 BS-11590,Brendan Sweed,Corporate
 BS-11665,Brian Stugart,Consumer
 BS-11755,Bruce Stewart,Consumer
@@ -149,7 +149,7 @@ CJ-12010,Caroline Jumper,Consumer
 CK-12205,Chloris Kastensmidt,Consumer
 CK-12325,Christine Kargatis,Home Office
 CK-12595,Clytie Kelty,Consumer
-CK-12760,Cyma Kinney,Corporate
+CK-12760, Cyma Kinney,Corporate
 CL-11890,Carl Ludwig,Consumer
 CL-12565,Clay Ludtke,Consumer
 CL-12700,Craig Leslie,Home Office
@@ -176,10 +176,10 @@ CS-12130,Chad Sievert,Consumer
 CS-12175,Charles Sheldon,Corporate
 CS-12250,Chris Selesnick,Corporate
 CS-12355,Christine Sundaresam,Consumer
-CS-12400,Christopher Schild,Home Office
+CS-12400,Christopher Schild,home office
 CS-12460,Chuck Sachs,Consumer
 CS-12490,Cindy Schnelling,Corporate
-CS-12505,Cindy Stewart,Consumer
+CS-12505,  Cindy Stewart  ,Consumer
 CT-11995,Carol Triggs,Consumer
 CV-12295,Christina VanderZanden,Consumer
 CV-12805,Cynthia Voltz,Corporate
@@ -199,7 +199,7 @@ DB-13555,Dorothy Badders,Corporate
 DB-13615,Doug Bickford,Consumer
 DB-13660,Duane Benoit,Consumer
 DC-12850,Dan Campbell,Consumer
-DC-13285,Debra Catini,Consumer
+DC-13285,Debra Catini ,Consumer
 DD-13570,Dorothy Dickinson,Consumer
 DE-13255,Deanra Eno,Home Office
 DF-13135,David Flashing,Consumer
@@ -228,7 +228,7 @@ DM-13525,Don Miller,Corporate
 DN-13690,Duane Noonan,Consumer
 DO-13435,Denny Ordway,Consumer
 DO-13645,Doug O'Connell,Consumer
-DP-13000,Darren Powers,Consumer
+DP-13000,Darren Powers, Consumer  
 DP-13105,Dave Poirier,Corporate
 DP-13165,David Philippe,Consumer
 DP-13390,Dennis Pardue,Home Office
@@ -238,7 +238,7 @@ DS-13030,Darrin Sayre,Home Office
 DS-13180,David Smith,Corporate
 DV-13045,Darrin Van Huff,Corporate
 DV-13465,Dianna Vittorini,Consumer
-DW-13195,David Wiener,Corporate
+DW-13195, David Wiener,Corporate
 DW-13480,Dianna Wilson,Home Office
 DW-13540,Don Weiss,Consumer
 DW-13585,Dorothy Wardle,Corporate
@@ -262,16 +262,16 @@ EH-13990,Erica Hackney,Consumer
 EH-14005,Erica Hernandez,Home Office
 EH-14125,Eugene Hildebrand,Home Office
 EH-14185,Evan Henry,Consumer
-EJ-13720,Ed Jacobs,Consumer
+EJ-13720, Ed Jacobs,Consumer
 EJ-14155,Eva Jacobs,Consumer
-EK-13795,Eileen Kiefer,Home Office
+EK-13795,Eileen Kiefer, Home Office  
 EL-13735,Ed Ludwig,Home Office
 EM-13810,Eleni McCrary,Corporate
-EM-13825,Elizabeth Moffitt,Corporate
+ EM-13825,Elizabeth Moffitt,Corporate
 EM-13960,Eric Murdock,Consumer
 EM-14065,Erin Mull,Consumer
 EM-14095,Eudokia Martin,Corporate
-EM-14140,Eugene Moren,Home Office
+EM-14140,Eugene Moren, Home Office  
 EM-14200,Evan Minnotte,Home Office
 EN-13780,Edward Nazzal,Consumer
 EP-13915,Emily Phan,Consumer
@@ -289,7 +289,7 @@ FM-14215,Filia McAdams,Corporate
 FM-14290,Frank Merwin,Home Office
 FM-14380,Fred McMath,Consumer
 FO-14305,Frank Olsen,Consumer
-FP-14320,Frank Preis,Consumer
+FP-14320 ,Frank Preis,Consumer
 FW-14395,Fred Wasserman,Corporate
 GA-14515,George Ashbrook,Consumer
 GA-14725,Guy Armstrong,Consumer
@@ -300,7 +300,7 @@ GG-14650,Greg Guthrie,Corporate
 GH-14410,Gary Hansen,Home Office
 GH-14425,Gary Hwang,Consumer
 GH-14485,Gene Hale,Corporate
-GH-14665,Greg Hansen,Consumer
+GH-14665 ,Greg Hansen,Consumer
 GK-14620,Grace Kelly,Corporate
 GM-14440,Gary McGarr,Consumer
 GM-14455,Gary Mitchum,Home Office
@@ -334,7 +334,7 @@ HR-14770,Hallie Redmond,Home Office
 HR-14830,Harold Ryan,Corporate
 HW-14935,Helen Wasserman,Corporate
 HZ-14950,Henia Zydlo,Consumer
-IG-15085,Ivan Gibson,Consumer
+IG-15085,Ivan Gibson,consumer
 IL-15100,Ivan Liston,Consumer
 IM-15055,Ionia McGrath,Consumer
 IM-15070,Irene Maddox,Consumer
@@ -392,14 +392,14 @@ JM-15250,Janet Martin,Consumer
 JM-15265,Janet Molinari,Corporate
 JM-15535,Jessica Myrick,Consumer
 JM-15580,Jill Matthias,Consumer
-JM-15655,Jim Mitchum,Corporate
+JM-15655 ,Jim Mitchum,Corporate
 JM-15865,John Murray,Consumer
-JM-16195,Justin MacKendrick,Consumer
+JM-16195,Justin MacKendrick, Consumer  
 JO-15145,Jack O'Briant,Corporate
 JO-15280,Jas O'Carroll,Consumer
 JO-15550,Jesus Ocampo,Home Office
 JP-15460,Jennifer Patt,Corporate
-JP-15520,Jeremy Pistek,Consumer
+JP-15520,Jeremy Pistek,consumer
 JP-16135,Julie Prescott,Home Office
 JR-15670,Jim Radford,Consumer
 JR-15700,Jocasta Rupert,Consumer
@@ -414,20 +414,20 @@ JW-15955,Joni Wasserman,Consumer
 JW-16075,Julia West,Consumer
 KA-16525,Kelly Andreada,Consumer
 KB-16240,Karen Bern,Corporate
-KB-16315,Karl Braun,Consumer
+KB-16315,Karl Braun,  CONSUMER  
 KB-16405,Katrina Bavinger,Home Office
-KB-16585,Ken Black,Corporate
+KB-16585,Ken Black,CORPORATE
 KB-16600,Ken Brennan,Corporate
 KC-16255,Karen Carlisle,Corporate
 KC-16540,Kelly Collister,Consumer
 KC-16675,Kimberly Carter,Corporate
-KD-16270,Karen Daniels,Consumer
-KD-16345,Katherine Ducich,Consumer
+KD-16270,Karen Daniels,  consumer 
+KD-16345,Katherine Ducich,consumer
 KD-16495,Keith Dawkins,Corporate
 KD-16615,Ken Dana,Corporate
 KE-16420,Katrina Edelman,Corporate
 KF-16285,Karen Ferguson,Home Office
-KH-16330,Katharine Harms,Corporate
+KH-16330,Katharine Harms,CORPORATE
 KH-16360,Katherine Hughes,Consumer
 KH-16510,Keith Herrera,Consumer
 KH-16630,Ken Heidel,Corporate
@@ -436,7 +436,7 @@ KL-16555,Kelly Lampkin,Corporate
 KL-16645,Ken Lonsdale,Consumer
 KM-16225,Kalyca Meade,Corporate
 KM-16375,Katherine Murray,Home Office
-KM-16660,Khloe Miller,Consumer
+KM-16660,Khloe Miller,consumer
 KM-16720,Kunst Miller,Consumer
 KN-16390,Katherine Nockton,Corporate
 KN-16450,Kean Nguyen,Corporate
@@ -459,34 +459,34 @@ LD-16855,Lela Donovan,Corporate
 LD-17005,Lisa DeCherney,Consumer
 LE-16810,Laurel Elliston,Consumer
 LF-17185,Luke Foster,Consumer
-LH-16750,Larry Hughes,Consumer
+ LH-16750,Larry Hughes,Consumer
 LH-16900,Lena Hernandez,Consumer
 LH-17020,Lisa Hazard,Consumer
 LH-17155,Logan Haushalter,Consumer
 LL-16840,Lauren Leatherbury,Consumer
 LM-17065,Liz MacKendrick,Consumer
 LO-17170,Lori Olson,Corporate
-LP-17080,Liz Pelletier,Consumer
+LP-17080,Liz Pelletier,  CONSUMER  
 LP-17095,Liz Preis,Consumer
 LR-16915,Lena Radford,Consumer
 LR-17035,Lisa Ryan,Corporate
-LS-16945,Linda Southworth,Corporate
+LS-16945,Linda Southworth ,Corporate
 LS-16975,Lindsay Shagiari,Home Office
 LS-17200,Luke Schmidt,Corporate
 LS-17230,Lycoris Saunders,Consumer
 LS-17245,Lynn Smith,Consumer
 LT-16765,Larry Tron,Consumer
-LT-17110,Liz Thompson,Consumer
+LT-17110,Liz Thompson ,Consumer
 LW-16825,Laurel Workman,Corporate
 LW-16990,Lindsay Williams,Corporate
 LW-17125,Liz Willingham,Consumer
-LW-17215,Luke Weiss,Consumer
+LW-17215,  Luke Weiss  ,Consumer
 MA-17560,Matt Abelman,Home Office
 MA-17995,Michelle Arnett,Home Office
 MB-17305,Maria Bertelson,Consumer
 MB-18085,Mick Brown,Consumer
 MC-17275,Marc Crier,Consumer
-MC-17425,Mark Cousins,Corporate
+MC-17425 ,Mark Cousins,Corporate
 MC-17575,Matt Collins,Consumer
 MC-17590,Matt Collister,Corporate
 MC-17605,Matt Connell,Corporate
@@ -509,12 +509,12 @@ MG-17890,Michael Granlund,Home Office
 MG-18145,Mike Gockenbach,Consumer
 MG-18205,Mitch Gastineau,Corporate
 MH-17290,Marc Harrigan,Home Office
-MH-17440,Mark Haberlin,Corporate
+MH-17440,Mark Haberlin,corporate
 MH-17455,Mark Hamilton,Consumer
 MH-17620,Matt Hagelstein,Corporate
-MH-17785,Maya Herman,Corporate
+MH-17785,  Maya Herman  ,Corporate
 MH-18025,Michelle Huthwaite,Consumer
-MH-18115,Mick Hernandez,Home Office
+MH-18115,Mick Hernandez,  HOME OFFICE  
 MJ-17740,Max Jones,Consumer
 MK-17905,Michael Kennedy,Corporate
 MK-18160,Mike Kennedy,Consumer
@@ -531,7 +531,7 @@ MN-17935,Michael Nguyen,Consumer
 MO-17500,Mary O'Rourke,Consumer
 MO-17800,Meg O'Connel,Home Office
 MO-17950,Michael Oakman,Consumer
-MP-17470,Mark Packer,Home Office
+MP-17470,Mark Packer,home office
 MP-17965,Michael Paige,Corporate
 MP-18175,Mike Pelletier,Home Office
 MR-17545,Mathew Reese,Home Office
@@ -554,7 +554,7 @@ MZ-17515,Mary Zewe,Corporate
 NB-18580,Nicole Brennan,Corporate
 NB-18655,Nona Balk,Corporate
 NC-18340,Nat Carroll,Consumer
-NC-18415,Nathan Cano,Consumer
+NC-18415,Nathan Cano, Consumer  
 NC-18535,Nick Crebassa,Corporate
 NC-18625,Noah Childs,Corporate
 ND-18370,Natalie DeCherney,Consumer
@@ -575,7 +575,7 @@ NP-18685,Nora Pelletier,Home Office
 NP-18700,Nora Preis,Consumer
 NR-18550,Nick Radford,Consumer
 NS-18505,Neola Schneider,Consumer
-NS-18640,Noel Staavos,Corporate
+NS-18640,  Noel Staavos  ,Corporate
 NW-18400,Natalie Webber,Consumer
 NZ-18565,Nick Zandusky,Home Office
 ON-18715,Odella Nelson,Corporate
@@ -583,7 +583,7 @@ OT-18730,Olvera Toch,Consumer
 PA-19060,Pete Armstrong,Home Office
 PB-18805,Patrick Bzostek,Home Office
 PB-19105,Peter Bühler,Consumer
-PB-19150,Philip Brown,Consumer
+PB-19150,Philip Brown,consumer
 PB-19210,Phillip Breyer,Corporate
 PC-18745,Pamela Coakley,Corporate
 PC-19000,Pauline Chand,Home Office
@@ -606,7 +606,7 @@ PO-18865,Patrick O'Donnell,Consumer
 PO-19180,Philisse Overcash,Home Office
 PO-19195,Phillina Ober,Home Office
 PP-18955,Paul Prost,Home Office
-PR-18880,Patrick Ryan,Consumer
+PR-18880,Patrick Ryan ,Consumer
 PS-18760,Pamela Stobb,Consumer
 PS-18970,Paul Stevenson,Home Office
 PS-19045,Penelope Sewall,Home Office
@@ -620,13 +620,13 @@ RA-19885,Ruben Ausman,Corporate
 RA-19915,Russell Applegate,Consumer
 RA-19945,Ryan Akin,Consumer
 RB-19330,Randy Bradley,Consumer
-RB-19360,Raymond Buch,Consumer
+RB-19360,Raymond Buch, Consumer  
 RB-19435,Richard Bierner,Consumer
 RB-19465,Rick Bensley,Home Office
 RB-19570,Rob Beeghly,Consumer
 RB-19645,Robert Barroso,Corporate
 RB-19705,Roger Barcio,Home Office
-RB-19795,Ross Baird,Home Office
+RB-19795 ,Ross Baird,Home Office
 RC-19825,Roy Collins,Consumer
 RC-19960,Ryan Crowe,Consumer
 RD-19480,Rick Duston,Consumer
@@ -640,7 +640,7 @@ RE-19405,Ricardo Emerson,Consumer
 RE-19450,Richard Eichhorn,Consumer
 RF-19345,Randy Ferguson,Corporate
 RF-19735,Roland Fjeld,Consumer
-RF-19840,Roy Französisch,Consumer
+RF-19840,Roy Französisch,  CONSUMER  
 RH-19495,Rick Hansen,Consumer
 RH-19510,Rick Huthwaite,Home Office
 RH-19555,Ritsa Hightower,Consumer
@@ -658,7 +658,7 @@ RR-19315,Ralph Ritter,Consumer
 RR-19525,Rick Reed,Corporate
 RS-19420,Ricardo Sperren,Corporate
 RS-19765,Roland Schwarz,Corporate
-RS-19870,Roy Skaria,Home Office
+RS-19870,Roy Skaria,  home office 
 RW-19540,Rick Wilson,Corporate
 RW-19630,Rob Williams,Corporate
 RW-19690,Robert Waldorf,Consumer
@@ -671,7 +671,7 @@ SC-20050,Sample Company A,Home Office
 SC-20095,Sanjit Chand,Consumer
 SC-20230,Scot Coram,Corporate
 SC-20260,Scott Cohen,Corporate
-SC-20305,Sean Christensen,Consumer
+SC-20305, Sean Christensen,Consumer
 SC-20380,Shahid Collister,Consumer
 SC-20440,Shaun Chance,Corporate
 SC-20575,Sonia Cooley,Consumer
@@ -724,8 +724,8 @@ SV-20785,Stewart Visinsky,Consumer
 SV-20815,Stuart Van,Corporate
 SV-20935,Susan Vittorini,Consumer
 SW-20245,Scot Wooten,Consumer
-SW-20275,Scott Williamson,Consumer
-SW-20350,Sean Wendt,Home Office
+SW-20275 ,Scott Williamson,Consumer
+SW-20350,Sean Wendt, Home Office  
 SW-20455,Shaun Weien,Consumer
 SW-20755,Steven Ward,Corporate
 SZ-20035,Sam Zeldin,Home Office
@@ -735,7 +735,7 @@ TB-21175,Thomas Boland,Corporate
 TB-21190,Thomas Brumley,Home Office
 TB-21250,Tim Brockman,Consumer
 TB-21280,Toby Braunhardt,Consumer
-TB-21355,Todd Boyes,Corporate
+TB-21355,Todd Boyes,CORPORATE
 TB-21400,Tom Boeckenhauer,Consumer
 TB-21520,Tracy Blumstein,Consumer
 TB-21595,Troy Blackwell,Consumer
@@ -770,7 +770,7 @@ TS-21610,Troy Staebel,Consumer
 TS-21655,Trudy Schmidt,Consumer
 TT-21070,Ted Trevino,Consumer
 TT-21220,Thomas Thornton,Consumer
-TT-21265,Tim Taslimi,Corporate
+TT-21265,Tim Taslimi,corporate
 TT-21460,Tonja Turnell,Home Office
 TW-21025,Tamara Willingham,Home Office
 TZ-21580,Tracy Zic,Consumer
@@ -792,3 +792,10 @@ YC-21895,Yoseph Carroll,Corporate
 YS-21880,Yana Sorensen,Corporate
 ZC-21910,Zuschuss Carroll,Consumer
 ZD-21925,Zuschuss Donatelli,Consumer
+RD-19480,Rick Duston,Consumer
+DK-12985,Darren Koutras,Consumer
+SB-20170,Sarah Bern,  consumer 
+SV-20935,Susan Vittorini,CONSUMER
+,Ghost Customer One,Consumer
+ZZ-99001,,Corporate
+ZZ-99002,Ghost Customer Three,
